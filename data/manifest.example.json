@@ -1,0 +1,19 @@
+{
+  "PMK_190_PMK.04_2022_SDSN.pdf": {
+    "nomor": "190/PMK.04/2022",
+    "jenis_aturan": "PMK",
+    "tahun": 2022,
+    "tentang": "Pengeluaran Barang Impor untuk Dipakai",
+    "rumpun": "Impor",
+    "is_sdsn": true,
+    "status_berlaku": "berlaku",
+    "url_sumber": "https://jdih.kemenkeu.go.id/",
+    "relasi": {
+      "mengubah": [],
+      "mencabut": ["228/PMK.04/2015"],
+      "diubah_oleh": [],
+      "dicabut_oleh": []
+    },
+    "catatan": "Contoh metadata opsional untuk PDF baru dari JDIH Kemenkeu."
+  }
+}

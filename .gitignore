@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+data/jdih.db*
+data/chroma/
+data/pdfs/*.pdf
+data/ocr_audit_report.json
+.pytest_cache/
+*.egg-info/

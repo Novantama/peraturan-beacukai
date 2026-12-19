@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "jdih-kemenkeu-rag": {
+      "command": "python",
+      "args": [
+        "-m",
+        "jdih_rag.mcp_server"
+      ],
+      "env": {
+        "JDIH_PROJECT_ROOT": "."
+      }
+    }
+  }
+}

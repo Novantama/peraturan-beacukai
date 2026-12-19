@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "jdih-kemenkeu-rag": {
+      "command": "/PATH/TO/peraturan-beacukai/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "jdih_rag.mcp_server"
+      ],
+      "env": {
+        "JDIH_PROJECT_ROOT": "/PATH/TO/peraturan-beacukai"
+      }
+    }
+  }
+}

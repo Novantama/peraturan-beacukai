@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jdih-rag"
+version = "0.2.0"
+description = "MCP Server & Local Legal RAG untuk Seluruh Peraturan Bea dan Cukai (DJBC) — plug-and-play untuk Antigravity, Claude Code, dan Cursor"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pymupdf>=1.24.0",
+    "mcp>=1.2.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+semantic = [
+    "chromadb>=0.6.0",
+    "google-genai>=1.0.0",
+]
+ocr = [
+    "rapidocr-onnxruntime>=1.4.0",
+    "pillow>=10.0.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+jdih-mcp = "jdih_rag.mcp_server:main"
+jdih-maintenance = "jdih_rag.maintenance:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

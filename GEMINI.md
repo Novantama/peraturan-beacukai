@@ -27,4 +27,4 @@ Gunakan format Markdown 4 bagian tanpa penomoran pada label heading:
 1. **Kesimpulan Singkat**: Jawaban langsung 2–4 kalimat (boleh/tidak, dokumen BC/CK, konsekuensi fasilitas/pungutan).
 2. **Dasar Hukum**: Daftar sitasi dengan notasi *jo.* (jika ada perubahan), pengelompokan pasal & ayat, halaman sumber, status berlaku, dan tautan resmi.
 3. **Kutipan Peraturan**: Kutipan pasal/ayat menggunakan *blockquote* (`>`). Dilarang memotong kata kunci hukum (*"kecuali"*, *"wajib"*, *"dapat"*, *"dilarang"*, *"paling lama"*, *"paling sedikit"*, *"dan/atau"*, serta angka batas waktu/persentase/nilai).
-4. **Analisis & Langkah Operasional PBC**: Poin-poin penerapan norma, *checklist* verifikasi dokumen/lapangan, tenggat waktu, risiko Audit/Monev, atau konsekuensi pungutan/sanksi.
+4. **Analisis & Langkah Operasional Pejabat Bea Cukai**: Poin-poin penerapan norma, *checklist* verifikasi dokumen/lapangan, tenggat waktu, risiko Audit/Monev, atau konsekuensi pungutan/sanksi.

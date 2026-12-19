@@ -93,7 +93,7 @@ Tidak butuh server cloud, tidak butuh *vector database* berbayar, dan **tidak bu
     </td>
     <td width="50%" valign="top">
       <strong>🤖 Siap Pakai Multi-Agent</strong><br />
-      Sudah menyertakan <em>rules</em> &amp; <em>skill</em> identik untuk <strong>Claude Code</strong> dan <strong>Google Antigravity</strong> agar AI selalu menjawab dalam format analisis PBC 4 bagian yang konsisten.
+      Sudah menyertakan <em>rules</em> &amp; <em>skill</em> identik untuk <strong>Claude Code</strong> dan <strong>Google Antigravity</strong> agar AI selalu menjawab dalam format analisis Pejabat Bea Cukai 4 bagian yang konsisten.
     </td>
   </tr>
   <tr>
@@ -284,7 +284,7 @@ Tambahkan blok berikut ke konfigurasi MCP client Anda (`mcp.json` / `cline_mcp_s
 - *"Peraturan pembebasan cukai etil alkohol dan dokumen `CK-*` apa saja?"*
 
 <details>
-<summary><b>📄 Lihat contoh output standar 4 bagian PBC</b></summary>
+<summary><b>📄 Lihat contoh output standar 4 bagian Pejabat Bea Cukai</b></summary>
 
 <br />
 
@@ -299,7 +299,7 @@ Tambahkan blok berikut ke konfigurasi MCP client Anda (`mcp.json` / `cline_mcp_s
 > > (1) Cukai atas barang kena cukai yang dibuat di Indonesia, dilunasi pada saat pengeluaran barang kena cukai dari Pabrik atau Tempat Penyimpanan.  
 > > (2) Cukai atas barang kena cukai yang diimpor, dilunasi pada saat barang kena cukai diimpor untuk dipakai.
 >
-> **Analisis & Langkah Operasional PBC**  
+> **Analisis & Langkah Operasional Pejabat Bea Cukai**  
 > - Pastikan seluruh pengajuan pelunasan cukai mengacu pada format dokumen terbaru di `PER-3/BC/2026`.  
 > - Verifikasi silang ketentuan peralihan dan tanggal mulai berlaku sebelum penetapan/pelayanan.
 
